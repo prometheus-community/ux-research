@@ -1,1 +1,3 @@
-* Arthur Sens <arthursens2005@gmail.com> @ArthurSens
+<!-- Generated from https://github.com/prometheus/org-infra/blob/main/team-members.yaml; edit the catalog instead. -->
+
+* Victoria Nduka @nwanduka
